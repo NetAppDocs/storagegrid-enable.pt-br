@@ -11,6 +11,9 @@ summary: Este relatório aborda a análise de big data no StorageGRID.
 :imagesdir: ../media/
 
 
+[role="lead"]
+A análise de dados é um dos casos de uso mais comuns para data lakes baseados em storage de objetos. Ao selecionar uma plataforma de análise, entender como as tecnologias de data warehouse e lakehouse interagem com o storage de objetos S3 pode ajudar você a otimizar o desempenho, a escalabilidade e a eficiência operacional. O StorageGRID oferece storage de objetos compatível com S3 para cargas de trabalho de análise, incluindo plataformas como Apache Spark, Dremio, Trino e Starburst.
+
 
 
 [[netapp-storagegrid-use-cases]]

@@ -3442,4 +3442,5 @@
   <block id="8f58f72ce7022a4fdfe329ca00a2e451" category="list-text">Thales CipherTrust Manager 2.21</block>
   <block id="b0ff3f641f5c47519d662ddd7719ff87" category="sidebar">StorageGRID 12.1</block>
   <block id="147e111488eb55eac75032941f65577f" category="list-text">WEKA v3.10 ou posterior</block>
+  <block id="7408450fc527ea7cf95ee02a041a379b" category="paragraph">A análise de dados é um dos casos de uso mais comuns para data lakes baseados em storage de objetos. Ao selecionar uma plataforma de análise, entender como as tecnologias de data warehouse e lakehouse interagem com o storage de objetos S3 pode ajudar você a otimizar o desempenho, a escalabilidade e a eficiência operacional. O StorageGRID oferece storage de objetos compatível com S3 para cargas de trabalho de análise, incluindo plataformas como Apache Spark, Dremio, Trino e Starburst.</block>
 </blocks>
