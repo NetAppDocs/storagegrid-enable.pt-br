@@ -37,8 +37,8 @@ NOTE: Para storage WORM (Object Lock), é necessário o Enterprise Vault versão
 * Foram criados grupos de armazenamento de cofre e uma loja de cofre. Para obter mais informações, consulte o veritas Enterprise Vault Administration Guide.
 * Um locatário, chave de acesso, chave secreta e bucket do StorageGRID foram criados.
 * Foi criado um ponto de extremidade do balanceador de carga StorageGRID (HTTP ou HTTPS).
-* Se estiver usando um certificado autoassinado, adicione o certificado de CA autoassinado do StorageGRID aos servidores de cofre empresarial. Para obter mais informações, consulte este https://www.veritas.com/support/en_US/article.100049744["artigo da base de dados de Conhecimento da veritas"^].
-* Atualize e aplique o arquivo de configuração mais recente do Enterprise Vault para habilitar soluções de armazenamento suportadas, como o NetApp StorageGRID. Para obter mais informações, consulte este https://www.veritas.com/content/support/en_US/article.100039174["artigo da base de dados de Conhecimento da veritas"^].
+* Se estiver usando um certificado autoassinado, adicione o certificado de CA autoassinado do StorageGRID aos servidores do Enterprise Vault. Para obter mais informações, consulte este  https://supportenterprisevault.cloud.com/support-home/kbsearch/article?articleNumber=100049744["artigo da base de dados de Conhecimento da veritas"^].
+* Atualize e aplique o arquivo de configuração mais recente do Enterprise Vault para habilitar soluções de armazenamento compatíveis, como o NetApp StorageGRID. Para obter mais informações, consulte este https://supportenterprisevault.cloud.com/support-home/kbsearch/article?articleNumber=100039174["artigo da base de dados de Conhecimento da veritas"^].
 
 
 

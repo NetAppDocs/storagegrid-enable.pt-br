@@ -260,7 +260,7 @@ Aug 22 15:14:24 aj-deb-prom01 prometheus[6498]: ts=2022-08-22T19:14:24.832Z call
 Aug 22 15:14:24 aj-deb-prom01 prometheus[6498]: ts=2022-08-22T19:14:24.832Z caller=main.go:961 level=info msg="Server is ready to receive web requests."
 Aug 22 15:14:24 aj-deb-prom01 prometheus[6498]: ts=2022-08-22T19:14:24.832Z caller=manager.go:941 level=info component="rule manager" msg="Starting rule manager..."
 ----
-. Agora você deve ser capaz de navegar até a IU do seu servidor prometheus http://Prometheus-server:9090[] e ver a IU
+. Agora você deve conseguir acessar a interface do usuário do seu servidor Prometheus em \http://<prometheus-server-ip>:9090 e visualizar a interface
 +
 image:prometheus/prometheus_ui.png["Página de IU do prometheus"]
 
@@ -318,7 +318,7 @@ sudo systemctl daemon-reload
 sudo systemctl start grafana-server
 sudo systemctl enable grafana-server.service
 ----
-. O Grafana agora está instalado e em execução. Quando você abre um navegador para HTTP://Prometheus-server:3000 você será recebido com a página de login do Grafana.
+. O Grafana agora está instalado e em execução. Quando você abrir um navegador em \http://<prometheus-server-ip>:3000, verá a página de login do Grafana.
 . As credenciais de login padrão são admin/admin, e você deve definir uma nova senha como ela solicita.
 
 

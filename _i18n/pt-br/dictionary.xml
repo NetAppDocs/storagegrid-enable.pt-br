@@ -1344,7 +1344,6 @@
   <block id="bd3813fae65cb7c59dcb2440c1767ac0" category="inline-link">Guia de endurecimento da StorageGRID</block>
   <block id="a0a2b190d72ee4645ce0b2c9bb0daaac" category="inline-link">Documentação do StorageGRID</block>
   <block id="0c39f21f8929ee8b7354d8a05b4f2494" category="inline-link">Política de notificação e resposta a vulnerabilidades de Segurança do produto NetApp</block>
-  <block id="e49b7c4182308a3c27dbec32987e8e67" category="paragraph">Além dos recursos descritos neste relatório, o StorageGRID segue o<block ref="304cf4448819c099eaccd4f8123ab72d" category="inline-link-rx"></block>. Vulnerabilidades relatadas são verificadas e respondidas de acordo com o processo de resposta a incidentes de segurança do produto.</block>
   <block id="23e21fdb0716a632da9ef25685dbc487" category="paragraph">O NetApp StorageGRID fornece recursos avançados de segurança para casos de uso de storage de objetos empresarial altamente exigentes.</block>
   <block id="3bdba8537a031ec25e6ed46ff2e22424" category="list-text">NetApp StorageGRID: SEC 17a-4(f), FINRA 4511(c) e CFTC 1,31(c)-(d) avaliação de conformidade <block ref="dc6d251ee495c96de57ac351b8ca3a6f" category="inline-link-rx"></block></block>
   <block id="682026a33ae6dd46be9dad491b716b01" category="section-title">Termos e acrônimos</block>
@@ -1934,8 +1933,6 @@
   <block id="03c9d88cda3782913d26a1a7bc26f136" category="list-text">Um locatário, chave de acesso, chave secreta e bucket do StorageGRID foram criados.</block>
   <block id="e0824b7fe5042443d6867a035cbc059d" category="list-text">Foi criado um ponto de extremidade do balanceador de carga StorageGRID (HTTP ou HTTPS).</block>
   <block id="6c73463ffeddef6e57a34a14bafd3419" category="inline-link">artigo da base de dados de Conhecimento da veritas</block>
-  <block id="ddf1e2343a6c7e2d16b8597f3e961548" category="list-text">Se estiver usando um certificado autoassinado, adicione o certificado de CA autoassinado do StorageGRID aos servidores de cofre empresarial. Para obter mais informações, consulte este<block ref="96b16704d1203901b729f96db3886a57" category="inline-link-rx"></block>.</block>
-  <block id="15022c2cf46544f0b3a7bf0180d8ebe5" category="list-text">Atualize e aplique o arquivo de configuração mais recente do Enterprise Vault para habilitar soluções de armazenamento suportadas, como o NetApp StorageGRID. Para obter mais informações, consulte este<block ref="9c1aa3a99115a819862872de47644b63" category="inline-link-rx"></block>.</block>
   <block id="2b95da50afe417c5fdfe08882fc95a9a" category="section-title">Configure o StorageGRID com o veritas Enterprise Vault</block>
   <block id="5785dc46caf2287e47aa188701676c27" category="paragraph">Para configurar o StorageGRID com o veritas Enterprise Vault, execute as seguintes etapas:</block>
   <block id="ccfce46e320ba5260f1ee1d4082cf063" category="list-text">Inicie o console Enterprise Vault Administration.</block>
@@ -2260,7 +2257,6 @@
   <block id="1c83729b0147981bd53a386123e950b2" category="list-text">Insira as linhas a seguir, observe o número--storage.tsdb.retension.time.1y que define a retenção dos dados métricos para 1 ano. Como alternativa, você pode usar 300GiB para basear a retenção nos limites de armazenamento. Este é o único local para definir a retenção de métricas.</block>
   <block id="c44e8fe3436b496aa03fa98464a357bb" category="list-text">Recarregue o serviço systemd para Registrar o novo serviço prometheus. Em seguida, inicie e ative o serviço prometheus.</block>
   <block id="a95dc294578d84798aa85e589b1d7169" category="list-text">Verifique se o serviço está funcionando corretamente</block>
-  <block id="efb4923d4171f8bbe31a74fc17e7a4ea" category="list-text">Agora você deve ser capaz de navegar até a IU do seu servidor prometheus<block ref="9c036ae021e9b80558a889223ee0da28" category="inline-link-rx"></block> e ver a IU</block>
   <block id="6246893720a6bc3db5f56c322fc01d95" category="inline-image-macro">Página de IU do prometheus</block>
   <block id="7f6c1fcf38d1a6f4098759a767d190ba" category="paragraph"><block ref="7f6c1fcf38d1a6f4098759a767d190ba" category="inline-image-macro-rx" type="image"></block></block>
   <block id="bc9d8c8501595ac689577e371305dd0c" category="list-text">Em destinos "Status", você pode ver o status do endpoint do StorageGRID que configuramos em prometheus.yml</block>
@@ -2278,7 +2274,6 @@
   <block id="2b486298e7630814372aec36baee859f" category="list-text">Adicione este repositório para versões estáveis:</block>
   <block id="166a21daf7286fbeb21167b5802de660" category="list-text">Depois de adicionar o repositório.</block>
   <block id="2557b3cde7450f332315bc10e61bdba8" category="list-text">Recarregue o serviço systemd para Registrar o novo serviço grafana. Em seguida, inicie e ative o serviço Grafana.</block>
-  <block id="c96bdac515037faefe395a7292cce691" category="list-text">O Grafana agora está instalado e em execução. Quando você abre um navegador para HTTP://Prometheus-server:3000 você será recebido com a página de login do Grafana.</block>
   <block id="b5ed0857233fefc7884d300cb79511cc" category="list-text">As credenciais de login padrão são admin/admin, e você deve definir uma nova senha como ela solicita.</block>
   <block id="a201e49270e34f12f6f8e8e17b7f63b4" category="section-title">Crie um painel Grafana para StorageGRID</block>
   <block id="8fa4555fc2e45c8e0b51029500b0ed27" category="paragraph">Com Grafana e Prometheus instalados e em execução, agora é hora de conetar os dois criando uma fonte de dados e construindo um painel</block>
@@ -3405,7 +3400,6 @@
   <block id="30002530dd9d601ecfd25a0f9db45aac" category="list-text">Documentação do Commvault + <block ref="e95efabe50ab92e4e6c01005628c651c" category="inline-link-rx"></block></block>
   <block id="c595219c0ed8ec59057d33c30bc5dc10" category="paragraph">Este artigo apresenta um benchmark abrangente de vários ecossistemas de data warehouse e lakehouse utilizando NetApp StorageGRID. O objetivo é determinar qual sistema apresenta o melhor desempenho com S3 object storage. Consulte este <block ref="c3c3137daa53bef038cd79c515f7a456" category="inline-link-rx"></block> para saber mais sobre arquiteturas de data warehouse/lakehouse e formatos de tabela (Parquet e Iceberg).</block>
   <block id="895e351c0837e8e1603831896d6eff24" category="list-text">Loadbalancer.org—Balanceamento de carga NetApp StorageGRID <block ref="0daf5e2b69f614a44c5f349c4458af38" category="inline-link-rx"></block></block>
-  <block id="4e9aec4caf563076c3e5a362fb3ffa9c" category="paragraph">Agora você pode usar a string do token de autorização para acessar métricas por meio do cURL. O processo para acessar métricas é semelhante às etapas da seção <block ref="370a8c788bfc0d36ebdde42d5a0e61ed" category="inline-link-macro-rx"></block>. No entanto, para fins de demonstração, mostramos um exemplo com GET /grid/metric-labels/{label}/values selecionado na categoria Métricas.</block>
   <block id="bba97812b5b364c799918082c0382688" category="inline-image-macro">veritas/veritas-create-bucket.png</block>
   <block id="5478aec58cd50a76fe7b0ac2dc424663" category="paragraph"><block ref="5478aec58cd50a76fe7b0ac2dc424663" category="inline-image-macro-rx" type="image"></block></block>
   <block id="3af07c1332ec0aab0ab6da0d4d2d723f" category="inline-image-macro">veritas/veritas-create-bucket-2.png</block>
@@ -3443,4 +3437,10 @@
   <block id="b0ff3f641f5c47519d662ddd7719ff87" category="sidebar">StorageGRID 12.1</block>
   <block id="147e111488eb55eac75032941f65577f" category="list-text">WEKA v3.10 ou posterior</block>
   <block id="7408450fc527ea7cf95ee02a041a379b" category="paragraph">A análise de dados é um dos casos de uso mais comuns para data lakes baseados em storage de objetos. Ao selecionar uma plataforma de análise, entender como as tecnologias de data warehouse e lakehouse interagem com o storage de objetos S3 pode ajudar você a otimizar o desempenho, a escalabilidade e a eficiência operacional. O StorageGRID oferece storage de objetos compatível com S3 para cargas de trabalho de análise, incluindo plataformas como Apache Spark, Dremio, Trino e Starburst.</block>
+  <block id="d77c7fe571d64360574a008fef027611" category="paragraph">Além das funcionalidades descritas neste relatório, o StorageGRID segue o<block ref="4c5cf57627dd488a7f6d94df4e8db4eb" category="inline-link-rx"></block>. As vulnerabilidades relatadas são verificadas e tratadas de acordo com o processo de resposta a incidentes de segurança do produto.</block>
+  <block id="8bda80a292ea4d1faa5345b4f4e1573e" category="paragraph">Agora você pode usar a string do token de autorização para acessar métricas por meio do cURL. O processo para acessar métricas é semelhante às etapas da seção <block ref="e8dade55d94bbf79f5a9e0d60e8b9163" category="inline-link-macro-rx"></block>. No entanto, para fins de demonstração, mostramos um exemplo com GET /grid/metric-labels/{label}/values selecionado na categoria Métricas.</block>
+  <block id="0ce920314adee107ea9f4715efc55472" category="list-text">Se estiver usando um certificado autoassinado, adicione o certificado de CA autoassinado do StorageGRID aos servidores do Enterprise Vault. Para obter mais informações, consulte este <block ref="56b9bfe01d3cf04b3f107f3f8178a5e6" category="inline-link-rx"></block>.</block>
+  <block id="77a99c68d4a1bcc489efaedf2f81d8ac" category="list-text">Atualize e aplique o arquivo de configuração mais recente do Enterprise Vault para habilitar soluções de armazenamento compatíveis, como o NetApp StorageGRID. Para obter mais informações, consulte este<block ref="5906a7358f9e1d2351926b6621eb4acd" category="inline-link-rx"></block>.</block>
+  <block id="00a090a871a0df6adc9219e75e6aed51" category="list-text">Agora você deve conseguir acessar a interface do usuário do seu servidor Prometheus em \http://&lt;prometheus-server-ip&gt;:9090 e visualizar a interface</block>
+  <block id="973ed7db4a25bc3f01fccde97b27c7a1" category="list-text">O Grafana agora está instalado e em execução. Quando você abrir um navegador em \http://&lt;prometheus-server-ip&gt;:3000, verá a página de login do Grafana.</block>
 </blocks>

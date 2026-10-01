@@ -31,7 +31,7 @@ Este artigo é uma visão geral dos muitos recursos de segurança do StorageGRID
 
 Este documento pretende ser uma folha de dados de segurança; ele não detalha como configurar o sistema para oferecer suporte aos recursos de segurança enumerados que não são configurados por padrão.  O https://docs.netapp.com/us-en/storagegrid/harden/index.html["Guia de endurecimento da StorageGRID"^] está disponível no site oficial https://docs.netapp.com/us-en/storagegrid/["Documentação do StorageGRID"^] página.
 
-Além dos recursos descritos neste relatório, o StorageGRID segue o https://www.netapp.com/us/legal/vulnerability-response.aspx["Política de notificação e resposta a vulnerabilidades de Segurança do produto NetApp"^]. Vulnerabilidades relatadas são verificadas e respondidas de acordo com o processo de resposta a incidentes de segurança do produto.
+Além das funcionalidades descritas neste relatório, o StorageGRID segue o https://security.netapp.com/policy/["Política de notificação e resposta a vulnerabilidades de Segurança do produto NetApp"^]. As vulnerabilidades relatadas são verificadas e tratadas de acordo com o processo de resposta a incidentes de segurança do produto.
 
 O NetApp StorageGRID fornece recursos avançados de segurança para casos de uso de storage de objetos empresarial altamente exigentes.
 
