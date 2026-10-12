@@ -2641,13 +2641,7 @@
   <block id="6ed9ef1283f8a665ad7dbfe450f4616c" category="paragraph">Para criar o banco de dados Eon on-premises, siga estas etapas:</block>
   <block id="c8fac0ae7f28a985c6f7041e704cb9e9" category="list-text">Para criar o banco de dados, use a<block ref="87d9cc3ea9ea36136197dfac04f97f7e" prefix=" " category="inline-code"></block> ferramenta.</block>
   <block id="ba1f54172ea851b435ebad930979214e" category="paragraph">A lista a seguir fornece uma breve explicação dos argumentos usados neste exemplo. Consulte o documento Vertica para obter uma explicação detalhada de todos os argumentos necessários e opcionais.</block>
-  <block id="d560ea5a8e684843d3e61026f97988ea" category="inline-xref">"Criando um arquivo de autorização para acessar o endpoint S3"</block>
-  <block id="49231ccf7e1f2892d02e363b3996f6b1" category="list-text">-x caminho/nome do ficheiro de autorização criado em <block ref="ff01d755c02cf9eac8acabe776f4ae31" category="inline-xref-macro-rx"></block> &gt;.</block>
   <block id="f405bc9fea0f983aec86bf3b39598931" category="paragraph">Os detalhes da autorização são armazenados no banco de dados após a criação bem-sucedida. Você pode remover esse arquivo para evitar expor a chave secreta S3.</block>
-  <block id="8bb92892cb170f0a2e9faa38b08707d2" category="list-text">--communal-storage-localização inferior a s3://StorageGRID bucketname&gt;</block>
-  <block id="730286a138b893db744ec9b6d5eb53cc" category="list-text">Lista separada por vírgulas de nós Vertica a serem usados para este banco de dados&gt;</block>
-  <block id="ff3ce7ef8f8faa42ab218e0e6a952005" category="list-text">-d nome do banco de dados a ser criado&gt;</block>
-  <block id="cbfebf618a39b6eebd458ebccb35811d" category="list-text">a palavra-passe a ser definida para esta nova base de dados&gt;. Por exemplo, veja o seguinte comando de exemplo:</block>
   <block id="f0f9a3849fe5730a2c9d6f1fec222ca3" category="paragraph">A criação de um novo banco de dados leva vários minutos de duração, dependendo do número de nós para o banco de dados. Ao criar banco de dados pela primeira vez, você será solicitado a aceitar o Contrato de Licença.</block>
   <block id="3b8065a08e54f4e0956f3b822ffb8a91" category="paragraph">Por exemplo, veja o seguinte arquivo de autorização de exemplo e<block ref="4b8d66b6fea92738d266b3270eb3ee2a" prefix=" " category="inline-code"></block> comando:</block>
   <block id="011babd6bb6bec44f7f5c42f6c3e7a38" category="cell">Tamanho do objeto (byte)</block>
@@ -3443,4 +3437,10 @@
   <block id="77a99c68d4a1bcc489efaedf2f81d8ac" category="list-text">Atualize e aplique o arquivo de configuração mais recente do Enterprise Vault para habilitar soluções de armazenamento compatíveis, como o NetApp StorageGRID. Para obter mais informações, consulte este<block ref="5906a7358f9e1d2351926b6621eb4acd" category="inline-link-rx"></block>.</block>
   <block id="00a090a871a0df6adc9219e75e6aed51" category="list-text">Agora você deve conseguir acessar a interface do usuário do seu servidor Prometheus em \http://&lt;prometheus-server-ip&gt;:9090 e visualizar a interface</block>
   <block id="973ed7db4a25bc3f01fccde97b27c7a1" category="list-text">O Grafana agora está instalado e em execução. Quando você abrir um navegador em \http://&lt;prometheus-server-ip&gt;:3000, verá a página de login do Grafana.</block>
+  <block id="e64c46bb4ce9a526df258e7f1272a8bf" category="list-text"><block ref="6c54c99ba9534ff26f0be55aca43ba88" prefix="" category="inline-code"></block></block>
+  <block id="27e5401a5432522c4a59659b79949bda" category="paragraph">Para obter detalhes sobre o arquivo de autorização, consulte <block ref="5652bb278cd06b6326f440573e03522e" category="inline-xref-macro-rx"></block>.</block>
+  <block id="deef0d341b8cf5253a456575b59ad3ce" category="list-text"><block ref="399fa6cc0d3e7718be729c48c6cbd287" prefix="" category="inline-code"></block></block>
+  <block id="9bcef99ac69179506104bc1a219370b4" category="list-text"><block ref="778e8289811af1130cb32a43d9f5bebf" prefix="" category="inline-code"></block></block>
+  <block id="85d18b76832b43fb6d1cbc2dbcbb077d" category="list-text"><block ref="b601ce715bcbacbaf5adf14ea523938a" prefix="" category="inline-code"></block></block>
+  <block id="1ea1e8a4588340cf0e25df3c8bc69bb7" category="list-text"><block ref="09f7639dfb26383ef118c948a1c0001b" prefix="" category="inline-code"></block> Por exemplo, veja o seguinte comando de exemplo:</block>
 </blocks>

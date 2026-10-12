@@ -196,14 +196,17 @@ Para criar o banco de dados Eon on-premises, siga estas etapas:
 A lista a seguir fornece uma breve explicação dos argumentos usados neste exemplo. Consulte o documento Vertica para obter uma explicação detalhada de todos os argumentos necessários e opcionais.
 
 +
-** -x caminho/nome do ficheiro de autorização criado em <<createauthorization,"Criando um arquivo de autorização para acessar o endpoint S3">> >.
+** `-x <path/filename of authorization file>`
++
+Para obter detalhes sobre o arquivo de autorização, consulte <<createauthorization,Criando um arquivo de autorização para acessar o endpoint S3>>.
+
 +
 Os detalhes da autorização são armazenados no banco de dados após a criação bem-sucedida. Você pode remover esse arquivo para evitar expor a chave secreta S3.
 
-** --communal-storage-localização inferior a s3://StorageGRID bucketname>
-** Lista separada por vírgulas de nós Vertica a serem usados para este banco de dados>
-** -d nome do banco de dados a ser criado>
-** a palavra-passe a ser definida para esta nova base de dados>. Por exemplo, veja o seguinte comando de exemplo:
+** `--communal-storage-location <s3://storagegrid bucketname>`
+** `-s <comma-separated list of Vertica nodes to be used for this database>`
+** `-d <name of database to be created>`
+** `-p <password to be set for this new database>` Por exemplo, veja o seguinte comando de exemplo:
 +
 [listing]
 ----
