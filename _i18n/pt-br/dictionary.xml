@@ -1145,9 +1145,7 @@
   <block id="bc967dc2d57e6eff184a821bf7577a80" category="section-title">Dimensionamento</block>
   <block id="900c557ee6849406e1e6f451f65bdde1" category="paragraph">Você pode expandir um sistema NetApp StorageGRID adicionando storage aos nós de storage, adicionando novos nós de grade a um local existente ou adicionando um novo local de data center. Você pode realizar expansões sem interromper a operação do seu sistema atual. O StorageGRID dimensiona a performance usando nós de performance mais alta para nós de storage ou o dispositivo físico que executa o balanceador de carga e os nós de administração ou simplesmente adicionando nós adicionais.</block>
   <block id="0694d153506368640733821297f39291" category="doc">Visão geral da solução testada</block>
-  <block id="4e50e1ccf2606dc28761309b196f635e" category="paragraph">A solução testada combina as soluções CommVault e NetApp para criar uma solução conjunta poderosa.</block>
   <block id="5ace00d58e334797dd5e45b5bf7c59af" category="section-title">Configuração da solução</block>
-  <block id="a3ad938334ebe31fa6bd5526fdde0c2d" category="paragraph">Na configuração do laboratório, o ambiente StorageGRID consistia em quatro dispositivos NetApp StorageGRID SG5712, um nó de administração principal virtual e um nó de gateway virtual. O dispositivo SG5712 é a opção de nível de entrada, uma configuração de linha de base. A escolha de opções de dispositivos de maior performance, como o NetApp StorageGRID SG5760 ou o SG6060, pode fornecer benefícios significativos de performance. Consulte o arquiteto de soluções da NetApp StorageGRID para obter assistência sobre o dimensionamento.</block>
   <block id="2be15e39561fa84b25d0eba23d56166d" category="paragraph">Na política de proteção de dados, o StorageGRID usa uma política de gerenciamento de ciclo de vida integrado (ILM) para gerenciar e proteger os dados. As regras do ILM são avaliadas em uma política de cima para baixo. Implementamos a política ILM mostrada na seguinte tabela:</block>
   <block id="9bae64ff51701a09557836797ee3739f" category="cell">Regra ILM</block>
   <block id="619dd4db8171a8f1bf978f44c9cf10c4" category="cell">Qualificadores</block>
@@ -1160,7 +1158,6 @@
   <block id="dcd8a20c909a5d0bbf6f852d688309cb" category="paragraph">Commit duplo</block>
   <block id="f2382f08b2b3ae5b16fd3e6a7f6fe40c" category="paragraph">A regra de cópia ILM 2 é a regra padrão. A regra de codificação de apagamento 2-1 foi aplicada para este teste a qualquer objeto 200KB ou maior. A regra padrão foi aplicada a objetos menores que 200KB. A aplicação das regras desta forma é uma melhor prática do StorageGRID.</block>
   <block id="fabdad0ed11dbcf22ebcc439b13c8b39" category="section-title">Especificações de hardware da StorageGRID</block>
-  <block id="9b937818d08afa5201fb28d96b471ef4" category="paragraph">A tabela a seguir descreve o hardware NetApp StorageGRID usado neste teste. O dispositivo StorageGRID SG5712 com rede 10Gbps é a opção de nível de entrada e representa uma configuração de linha de base. Opcionalmente, o SG5712 pode ser configurado para rede 25GbpsG.</block>
   <block id="3c02a379965ab0dfcd77b1c484450433" category="cell">Hardware</block>
   <block id="694e8d1f2ee056f98ee488bdc4982d73" category="cell">Quantidade</block>
   <block id="380dbc8d9d2c8a17f6ebb0b2c62d3e85" category="cell">Disco</block>
@@ -1173,8 +1170,6 @@
   <block id="11e8c7c9ca2479f825be4a5b2207c2e4" category="paragraph">10Gbps</block>
   <block id="380be67f84564c575abe95593c0c96c3" category="paragraph">A escolha de opções de dispositivo de alta performance, como os dispositivos NetApp StorageGRID SG5760, SG6060 ou All Flash SGF6112, pode fornecer benefícios significativos de desempenho. Consulte o arquiteto de soluções da NetApp StorageGRID para obter assistência sobre o dimensionamento.</block>
   <block id="504f6d3f951c7f8eedbdd452f719fd08" category="section-title">Requisitos de software CommVault e StorageGRID</block>
-  <block id="b301ee4b9911f0f8321c64e6c4bee15b" category="paragraph">As tabelas a seguir listam os requisitos de software para o software CommVault e NetApp StorageGRID instalados no software VMware para nossos testes. Quatro gerenciadores de transmissão de dados do MediaAgent e um servidor CommServe foram instalados. No teste, a rede 10GbpsG foi implementada para a infraestrutura VMware. A tabela a seguir</block>
-  <block id="0f0740e8993dbdec76dca742beba6153" category="paragraph">A tabela a seguir lista todos os requisitos de sistema do software CommVault:</block>
   <block id="2cb05e4bb7830be982f0922fed86b4cd" category="cell">Componente</block>
   <block id="8a5227cc82d14862956938caffc1acf2" category="cell">Armazenamento de dados</block>
   <block id="6f6cb72d544962fa333e2e34ce64f719" category="cell">Tamanho</block>
@@ -1198,8 +1193,6 @@
   <block id="4c5da6b5ca9d093be38b4da1035de5ca" category="paragraph">Mais de 200 anos</block>
   <block id="d02340dc3ba5e6755a60283779457ac6" category="paragraph">DDB</block>
   <block id="4b68c01a22855e38e3082b749de02ba5" category="paragraph">200-80.000K</block>
-  <block id="50206f2358d7c5fce774f80e114e73f4" category="paragraph">No ambiente de teste, um nó de administrador principal virtual e um nó de gateway virtual foram implantados no VMware em um storage array do NetApp e-Series E2812. Cada nó estava em um servidor separado com os requisitos mínimos de ambiente de produção descritos na tabela a seguir:</block>
-  <block id="85e7d98a8f11e7daca0801c35ec37b71" category="paragraph">A tabela a seguir lista os requisitos para nós de administração virtual do StorageGRID e nós de gateway:</block>
   <block id="5d56dbd20d9ee1ab8a722ff12e331953" category="cell">VCPU</block>
   <block id="f7aa6dfb52b6b0d539a8be4872a287f8" category="paragraph">Nó de gateway</block>
   <block id="2be1f61edb7b7e4217e348e8d68c3bdb" category="paragraph">100GB LUN para o SO</block>
@@ -3443,4 +3436,13 @@
   <block id="9bcef99ac69179506104bc1a219370b4" category="list-text"><block ref="778e8289811af1130cb32a43d9f5bebf" prefix="" category="inline-code"></block></block>
   <block id="85d18b76832b43fb6d1cbc2dbcbb077d" category="list-text"><block ref="b601ce715bcbacbaf5adf14ea523938a" prefix="" category="inline-code"></block></block>
   <block id="1ea1e8a4588340cf0e25df3c8bc69bb7" category="list-text"><block ref="09f7639dfb26383ef118c948a1c0001b" prefix="" category="inline-code"></block> Por exemplo, veja o seguinte comando de exemplo:</block>
+  <block id="41cc091f417ae093eb274aa009019d66" category="summary">Analise a solução Commvault e StorageGRID testada, incluindo a política ILM, as especificações de hardware e os requisitos de software utilizados na configuração do laboratório.</block>
+  <block id="b8a6b4a259de4b07e5aefc2ccea25418" category="doc">Configuração testada da solução Commvault e NetApp StorageGRID</block>
+  <block id="f1dd4cd4ce532245e92e8b5497218724" category="paragraph">A solução testada combina o software de proteção de dados Commvault e o NetApp StorageGRID de storage de objetos em uma solução de backup conjunta. Use a configuração do laboratório como referência ao planejar sua própria implementação.</block>
+  <block id="7228cf058fb7ffe206ae122766c469d6" category="paragraph">Na configuração do laboratório, o ambiente do StorageGRID consistia em quatro appliances NetApp StorageGRID SG5712, um nó de administração principal virtual e um nó de gateway virtual. O appliance SG5712 é a opção básica, uma configuração de linha de base. Escolher opções de appliance de maior desempenho, como o NetApp StorageGRID SG5760 ou SG6060, pode proporcionar benefícios significativos de desempenho. Consulte seu arquiteto de soluções do NetApp StorageGRID para obter ajuda com o dimensionamento.</block>
+  <block id="d276e52b5b2f2298ab75b5e815caee86" category="paragraph">O dispositivo StorageGRID SG5712 com rede de 10Gbps é a opção básica e representa uma configuração de linha de base. Opcionalmente, o SG5712 pode ser configurado para rede de 25Gbps. A tabela a seguir descreve o hardware do NetApp StorageGRID usado neste teste:</block>
+  <block id="52d5621180021e5db42bbb5deff3ba4a" category="paragraph">Esta seção descreve o software Commvault e o StorageGRID da NetApp instalados no VMware para nossos testes. Foram instalados quatro gerenciadores de transmissão de dados MediaAgent e um servidor CommServe. No teste, foi implementada uma rede de 10 Gbps para a infraestrutura do VMware.</block>
+  <block id="924c4b4a482431806d4106247d0842a3" category="paragraph">A tabela a seguir lista os requisitos totais do sistema para o software Commvault:</block>
+  <block id="e06cb416661e251ece85604266f5fc35" category="paragraph">No ambiente de teste, um nó de administração principal virtual e um nó de gateway virtual foram implantados no VMware em um array de storage NetApp E-Series E2812. Cada nó estava em um servidor separado que atendia aos requisitos mínimos para um ambiente de produção.</block>
+  <block id="bf35b7e7a24afb8fe4a9fa8a0daa758b" category="paragraph">A tabela a seguir lista os requisitos para os nós de Admin virtuais e os nós de Gateway do StorageGRID:</block>
 </blocks>

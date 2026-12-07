@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: technical-reports/commvault-solution-overview.html 
 keywords: Backup, on-premises, commvault, storagegrid, object, S3, WORM 
-summary: Explore alguns casos de uso para configurações do StorageGRID implementadas pelos clientes e PELA TI DA NetApp. 
+summary: Analise a solução Commvault e StorageGRID testada, incluindo a política ILM, as especificações de hardware e os requisitos de software utilizados na configuração do laboratório. 
 ---
-= Visão geral da solução testada
+= Configuração testada da solução Commvault e NetApp StorageGRID
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,14 +14,14 @@ summary: Explore alguns casos de uso para configurações do StorageGRID impleme
 
 
 [role="lead"]
-A solução testada combina as soluções CommVault e NetApp para criar uma solução conjunta poderosa.
+A solução testada combina o software de proteção de dados Commvault e o NetApp StorageGRID de storage de objetos em uma solução de backup conjunta. Use a configuração do laboratório como referência ao planejar sua própria implementação.
 
 
 
 [[solution-setup]]
 == Configuração da solução
 
-Na configuração do laboratório, o ambiente StorageGRID consistia em quatro dispositivos NetApp StorageGRID SG5712, um nó de administração principal virtual e um nó de gateway virtual. O dispositivo SG5712 é a opção de nível de entrada, uma configuração de linha de base. A escolha de opções de dispositivos de maior performance, como o NetApp StorageGRID SG5760 ou o SG6060, pode fornecer benefícios significativos de performance. Consulte o arquiteto de soluções da NetApp StorageGRID para obter assistência sobre o dimensionamento.
+Na configuração do laboratório, o ambiente do StorageGRID consistia em quatro appliances NetApp StorageGRID SG5712, um nó de administração principal virtual e um nó de gateway virtual. O appliance SG5712 é a opção básica, uma configuração de linha de base. Escolher opções de appliance de maior desempenho, como o NetApp StorageGRID SG5760 ou SG6060, pode proporcionar benefícios significativos de desempenho. Consulte seu arquiteto de soluções do NetApp StorageGRID para obter ajuda com o dimensionamento.
 
 Na política de proteção de dados, o StorageGRID usa uma política de gerenciamento de ciclo de vida integrado (ILM) para gerenciar e proteger os dados. As regras do ILM são avaliadas em uma política de cima para baixo. Implementamos a política ILM mostrada na seguinte tabela:
 
@@ -54,7 +54,7 @@ A regra de cópia ILM 2 é a regra padrão. A regra de codificação de apagamen
 [[storagegrid-hardware-specifications]]
 == Especificações de hardware da StorageGRID
 
-A tabela a seguir descreve o hardware NetApp StorageGRID usado neste teste. O dispositivo StorageGRID SG5712 com rede 10Gbps é a opção de nível de entrada e representa uma configuração de linha de base. Opcionalmente, o SG5712 pode ser configurado para rede 25GbpsG.
+O dispositivo StorageGRID SG5712 com rede de 10Gbps é a opção básica e representa uma configuração de linha de base. Opcionalmente, o SG5712 pode ser configurado para rede de 25Gbps. A tabela a seguir descreve o hardware do NetApp StorageGRID usado neste teste:
 
 [cols="1a,1a,1a,1a,1a"]
 |===
@@ -80,9 +80,9 @@ A escolha de opções de dispositivo de alta performance, como os dispositivos N
 [[commvault-and-storagegrid-software-requirements]]
 == Requisitos de software CommVault e StorageGRID
 
-As tabelas a seguir listam os requisitos de software para o software CommVault e NetApp StorageGRID instalados no software VMware para nossos testes. Quatro gerenciadores de transmissão de dados do MediaAgent e um servidor CommServe foram instalados. No teste, a rede 10GbpsG foi implementada para a infraestrutura VMware. A tabela a seguir
+Esta seção descreve o software Commvault e o StorageGRID da NetApp instalados no VMware para nossos testes. Foram instalados quatro gerenciadores de transmissão de dados MediaAgent e um servidor CommServe. No teste, foi implementada uma rede de 10 Gbps para a infraestrutura do VMware.
 
-A tabela a seguir lista todos os requisitos de sistema do software CommVault:
+A tabela a seguir lista os requisitos totais do sistema para o software Commvault:
 
 [cols="1a,1a,1a,1a,1a,1a"]
 |===
@@ -183,9 +183,9 @@ DDB
 200-80.000K
 
 |===
-No ambiente de teste, um nó de administrador principal virtual e um nó de gateway virtual foram implantados no VMware em um storage array do NetApp e-Series E2812. Cada nó estava em um servidor separado com os requisitos mínimos de ambiente de produção descritos na tabela a seguir:
+No ambiente de teste, um nó de administração principal virtual e um nó de gateway virtual foram implantados no VMware em um array de storage NetApp E-Series E2812. Cada nó estava em um servidor separado que atendia aos requisitos mínimos para um ambiente de produção.
 
-A tabela a seguir lista os requisitos para nós de administração virtual do StorageGRID e nós de gateway:
+A tabela a seguir lista os requisitos para os nós de Admin virtuais e os nós de Gateway do StorageGRID:
 
 [cols="1a,1a,1a,1a,1a"]
 |===
